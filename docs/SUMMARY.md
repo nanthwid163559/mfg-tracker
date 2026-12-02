@@ -34,4 +34,3 @@ A working end-to-end prototype that covers all four scope items and adds traceab
 
 ## Use of AI tools
 I used Claude (Anthropic) as a coding assistant throughout. It translated and broke down the brief, proposed the data model and business rules, and generated most of the code: backend, React frontend, tests, build scripts and documentation. It also ran and verified the app on my machine. My role was to set direction and make decisions: choosing a separate React frontend over server-rendered pages, asking for fixes (Java 17 compatibility, cookie-only sessions, showing why an order is blocked), and reviewing the result.
-*[Add what you reviewed or changed yourself, and which design choices you would defend or do differently.]*
