@@ -1,0 +1,10 @@
+target/
+data/
+frontend/node/
+frontend/node_modules/
+_to_delete/
+.github/modernize/
+.idea/
+.vscode/
+*.iml
+.DS_Store
